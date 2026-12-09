@@ -3,12 +3,16 @@
 [[clause_references]]
 == References
 
-* [[[OAProc-1,OGC 18-062]]], Pross, B.: OGC 18-062, *OGC API - Processes - Part 1: Core*
+* [[[OAProc-1,OGC 18-062]]], Pross, B., Vretanos, P.: OGC 18-062, *OGC API - Processes - Part 1: Core*, https://fix.me
 
-* [[[OAFeat-1,OGC 17-069r3]]], OGC 17-069r3, OGC API - Features - Part 1: Core
+* [[[OAComm-1,OGC 19-072]]], Heazel, C.: OGC 19-072, *OGC API - Common - Part 1: Core*, https://docs.ogc.org/is/19-072/19-072.html
 
-* [[[OAFeat-4,OGC 20-004r1]]], OGC 20-004-r1 OGC API - Features - Part 4: Create, Replace, Update and Delete
+* [[[OAComm-5,OGC 20-004r1]]], Vretanos, P., Portele, C.: *OGC 20-004-r2 OGC API - Features - Part 4 / OGC API - Common - Part 5: Create, Replace, Update and Delete*, https://docs.ogc.org/DRAFTS/20-002r2.html
+
+* [[[rfc2616,IETF RFC 2616]]], Fielding, R., Gettys, J., Frystyk H., Masinter L. Leach P., Berners-Lee, T.: IETF RFC 2616, *Hypertext Transfer Protocol -- HTTP/1.1*, 1999 http://tools.ietf.org/rfc/rfc2616.txt
 
 * [[[rfc6902,IETF RFC 6902]]], Bryan, P., Nottingham, M.: IETF RFC 6902, *JavaScript Object Notation (JSON) Patch*, 2013 http://tools.ietf.org/rfc/rfc6902.txt
+
+* [[[rfc6906,IETF RFC 6906]]], Wilde, E.: IETF RFC 6906, *The 'profile' Link Relation Type*, 2013 http://tools.ietf.org/rfc/rfc6906.txt
 
 * [[[rfc2387,IETF RFC 2387]]], E. Levinson: IETF RFC 2387, *The MIME Multipart/Related Content-type*, 1998 http://tools.ietf.org/rfc/rfc2387.txt

@@ -1,4 +1,4 @@
-[[req_deploy-replace-undeploy_deploy_unsupported-media-type]]
+[[req_deploy-replace-undeploy_deploy-unsupported-media-type]]
 [requirement]
 ====
 [%metadata]
@@ -6,8 +6,7 @@ identifier:: /req/deploy-replace-undeploy/deploy-unsupported-media-type
 
 [.component,class=part]
 --
-If the server does not support the `Content-Type` header associated with the request body,
-the code of the response SHALL be `415 Unsupported Media Type`.
+If the server does not support the media type of the request body of the deploy operation, asserted using the HTTP header `Content-Type`, the server SHALL response with an HTTP status code `415`.
 --
 
 [.component,class=part]

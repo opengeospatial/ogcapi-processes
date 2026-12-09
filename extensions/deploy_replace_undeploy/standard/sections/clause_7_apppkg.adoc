@@ -8,9 +8,8 @@ include::../requirements/requirements_class_ogcapppkg.adoc[]
 
 This requirements class defines the schema of an `OGC Application Package`.
 
-An `OGC Application Package` is a document that describes a process in sufficient
-detail so that an implementation of this Standard can dynamically deploy that
-process and make it accessible via an the processes API defined in https://fix.me["OGC API - Processes - Part 1: Core"].
+An `OGC Application Package` is a document that describes a process in sufficient detail so that an implementation of this Standard can dynamically deploy that
+process and make it accessible via an the processes API defined in <<OAProc-1,"OGC API - Processes - Part 1: Core">>.
 
 The information contained in an `OGC Application Package` includes:
 
@@ -37,7 +36,7 @@ NOTE: The `processDescription` property is optional and if it is not included in
 
 The execution unit, specified using the <<sc_ogcapppkg_execution-unit-property,`executionUnit` property>>, describes the code that a processing server must execute whenever a mutable process is invoked.
 
-include::../requirements/ogcapppkg/REQ_executionUnit-schema.adoc[]
+include::../requirements/ogcapppkg/REQ_executionUnit.adoc[]
 
 Conformance classes for two types of execution units are defined in this Standard:
 
@@ -84,10 +83,3 @@ The following example illustrates an execution unit where the executable code is
   }
 }
 ----
-
-[[sc_ogcapppkg_media-types]]
-=== Media types in operations
-
-include::../requirements/ogcapppkg/REQ_request-body.adoc[]
-
-include::../requirements/ogcapppkg/REQ_response-body.adoc[]

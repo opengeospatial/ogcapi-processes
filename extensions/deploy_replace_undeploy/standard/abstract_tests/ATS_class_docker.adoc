@@ -6,17 +6,34 @@
 identifier:: https://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/docker
 subject:: <<rc_docker,https://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/docker>>
 classification:: Target Type:Web API
-conformance-test:: /conf/docker/deploy-body
-conformance-test:: /conf/docker/replace-body
+conformance-test:: /conf/docker/bindings
+conformance-test:: /conf/docker/config
+conformance-test:: /conf/docker/deployment
+conformance-test:: /conf/docker/image-ref
+conformance-test:: /conf/docker/schema
 ====
 
-[[ats_docker_deploy-operation]]
-==== Deploy operation
+[[ats_docker_Schema]]
+==== Schema
 
-include::docker/deploy/ATS_body.adoc[]
+include::docker/ATS_schema.adoc[]
 
-[[ats_docker_replace-operation]]
-==== Replace operation
+[[ats_docker_container-image-ref]]
+==== Container image reference
 
-include::docker/replace/ATS_body.adoc[]
+include::docker/ATS_image-ref.adoc[]
 
+[[ats_docker_container-deployment-platform]]
+==== Container deplopment platform
+
+include::docker/ATS_deployment.adoc[]
+
+[[ats_docker_execution-env-config]]
+==== Execution environment configuration
+
+include::docker/ATS_config.adoc[]
+
+[[ats_docker_io-bindings]]
+==== Input and output bindings
+
+include::docker/ATS_bindings.adoc[]

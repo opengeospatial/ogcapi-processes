@@ -1,0 +1,37 @@
+[[ats_docker_bindings]]
+
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/docker/bindings
+target:: <<req_docker_bindings,/req/docker/bindings>>
+target:: <<req_docker_input-binding,/req/docker/input-binding>>
+target:: <<req_docker_output-binding,/req/docker/output-binding>>
+target:: <<req_docker_expression-lang,/req/docker/expression-lang>>
+conditions::
++
+--
+Applies *only* if:
+
+* the value of the `type` member of the execution unit is `docker` or `oci`,
+* the `value` member is present and includes a `bindings` member containing an `inputBindings` and/or `outputBindings` member.
+
+If these conditions is not met, mark the test as *Not Applicable (N/A)*.
+--
+test-purpose:: Verify that the binding information specified using the `bindings` field of the <<sc_ogcapppkg_execution-unit-property,`executionUnit`>> of an <<clause_ogcapppkg,OGC Application Package>> can be used to execute the container image.
+test-method::
++
+--
+1. Obtain a description for each process (path: `/processes/{processID}`) listed in the processes array (path: `/processes`) by executing the `/conf/core/process-description-op` test from <<OAProc-1>>.
+
+2. Verify that any input bindings conform to the link:https://github.com/opengeospatial/ogcapi-processes/blob/master/openapi/schemas/processes-dru/inputBinding.yaml[inputBindings.yaml] schema.
+
+3. Verify that any output bindings conform to the link:https://github.com/opengeospatial/ogcapi-processes/blob/master/openapi/schemas/processes-dru/outputBinding.yaml[outputBindings.yaml] schema.
+
+4. If the value form of any binding is an expression, verify that the expression is specified using https://docs.ogc.org/is/21-065r2/21-065r2.html[CQL2].
+
+5. Verify successful execution of each process using test `/conf/core/process-execute-op` of <<OAProc-1>>.  This will indicate that the binding information, specified using the `inputBindings` and `outputBindings` properties, is valid and was successfully used to invoke the execution unit (i.e. the binding information was used to  map the process inputs and outputs specified at the API to the arguments necessary to invoke the execution unit in its execution enviroment (e.g. command line arguments).
+
+6. If possible, monitor the execution using appropriate tools (e.g. `docker ps`) to verify that the invocation is valid (e.g that the command line invocation is correct).
+--
+====
