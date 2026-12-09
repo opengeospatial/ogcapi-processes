@@ -9,7 +9,7 @@ include::../requirements/requirements_class_deploy-replace-undeploy.adoc[]
 A server that implements the DRU Requirements Class provides the ability to
 dynamically deploy, replace and undeploy processes from the API.
 
-The core definitions of the deploy, replace and undeploy  operations are defined in <<OAComm-5,OGC API - Features - Part 4 / OGC API - Common - Part 5: Create, Replace, Update and Delete>>. In that Standard the corresponding operations are named _create_, _replace_ and _delete_.  This Standard defines additional requirements that are specific to Process resources.  Specifically:
+The core definitions of the deploy, replace, and undeploy operations—including their base endpoint paths, HTTP methods, and standard request/response interactions—are defined in <<OAComm-5,OGC API - Common - Part 5: Create, Replace, Update and Delete>>. In that Standard, the corresponding operations are named create, replace, and delete. This Standard defines additional requirements and payload constraints that are specific to Process resources.  Specifically:
 
 * the HTTP POST method is used to deploy a new process to the API,
 
@@ -20,7 +20,7 @@ The core definitions of the deploy, replace and undeploy  operations are defined
 Deploying or replacing a process requires that a formal description of the new or replacement process be provided by the client.  This Standard does not mandate that a specific processes description language or vocabulary be used.  However, to promote interoperability, this Standard defines two conformance classes:
 
  * <<rc_ogcapppkg,OGC Application Package>>, that defines a formal process description language encoded using JSON,
- * <<rc_cwl,CWL>>, that supports the use of the https://www.commonwl.org/specification/[_Common Workflow Language_] as the process description vocabulary.
+ * <<rc_cwl,CWL>>, that supports the use of the https://www.commonwl.org/specification/[_Common Workflow Language_] as the process representation that can be provided directly in a POST request to the server or as the process description vocabulary that can be embedded within the execution unit section of an <<rc_ogcapppkg,OGC Application Package>>.
 
 A recommendation is made later in this Standard that all implementations support the <<rc_ogcapppkg,OGC Application Package>>.
 

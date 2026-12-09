@@ -3,11 +3,11 @@
 [[clause_references]]
 == References
 
-* [[[OAProc-1,OGC 18-062]]], Pross, B.: OGC 18-062, *OGC API - Processes - Part 1: Core*
+* [[[OAProc-1,OGC 18-062]]], Pross, B., Vretanos, P.: OGC 18-062, *OGC API - Processes - Part 1: Core*, https://fix.me
 
-* [[[OAComm-1,OGC 19-072]]], OGC 19-072, OGC API - Common - Part 1: Core
+* [[[OAComm-1,OGC 19-072]]], Heazel, C.: OGC 19-072, *OGC API - Common - Part 1: Core*, https://docs.ogc.org/is/19-072/19-072.html
 
-* [[[OAComm-5,OGC 20-004r1]]], OGC 20-004-r2 OGC API - Features - Part 4 / OGC API - Common - Part 5: Create, Replace, Update and Delete
+* [[[OAComm-5,OGC 20-004r1]]], Vretanos, P., Portele, C.: *OGC 20-004-r2 OGC API - Features - Part 4 / OGC API - Common - Part 5: Create, Replace, Update and Delete*, https://docs.ogc.org/DRAFTS/20-002r2.html
 
 * [[[rfc2616,IETF RFC 2616]]], Fielding, R., Gettys, J., Frystyk H., Masinter L. Leach P., Berners-Lee, T.: IETF RFC 2616, *Hypertext Transfer Protocol -- HTTP/1.1*, 1999 http://tools.ietf.org/rfc/rfc2616.txt
 
