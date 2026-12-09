@@ -24,9 +24,9 @@ test-method::
 --
 1. Obtain a description for each process (path: `/processes/{processID}`) listed in the processes array (path: `/processes`) by executing the `/conf/core/process-description-op` test from <<OAProc-1>>.
 
-2. Verify that any input bindings conform to the link:../../../../../openapi/schemas/processes-dru/inputBindings.yaml[inputBindings.yaml] schema.
+2. Verify that any input bindings conform to the link:https://github.com/opengeospatial/ogcapi-processes/blob/master/openapi/schemas/processes-dru/inputBinding.yaml[inputBindings.yaml] schema.
 
-3. Verify that any output bindings conform to the link:../../../../../openapi/schemas/processes-dru/outputBindings.yaml[outputBindings.yaml] schema.
+3. Verify that any output bindings conform to the link:https://github.com/opengeospatial/ogcapi-processes/blob/master/openapi/schemas/processes-dru/outputBinding.yaml[outputBindings.yaml] schema.
 
 4. If the value form of any binding is an expression, verify that the expression is specified using https://docs.ogc.org/is/21-065r2/21-065r2.html[CQL2].
 
